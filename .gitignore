@@ -16,3 +16,16 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 构建产物
+dist/
+
+# 生成的测试点云 (可用 npm run gen:test 重新生成)
+testdata/*.las
+public/sample/*.las
+
+# 运行日志
+*.log
+
+# 无头 E2E 临时配置
+.e2e-chrome/

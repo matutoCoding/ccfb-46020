@@ -1,0 +1,24 @@
+{
+  "name": "forest-plot-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "浏览器林业样地点云单木分割与测树系统 (TypeScript + WebGL2 + IndexedDB)",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "serve": "node server.mjs",
+    "gen:test": "tsx scripts/gen-test-data.ts",
+    "verify": "tsx scripts/verify-accuracy.ts",
+    "bench": "tsx scripts/bench-perf.ts",
+    "e2e": "node scripts/e2e-headless.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  }
+}

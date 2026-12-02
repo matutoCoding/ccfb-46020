@@ -1,0 +1,87 @@
+[
+  {
+    "name": "应用加载且暴露 __FOREST__ API",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "WebGL2 上下文可用",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "IndexedDB 可用",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "生成 80 株真值样地",
+    "pass": true,
+    "detail": "treeCount=80, points=1910131"
+  },
+  {
+    "name": "自动分割检出 80 株",
+    "pass": true,
+    "detail": "detected=80, matched=80"
+  },
+  {
+    "name": "胸径最大误差 < 1cm (浏览器全流程)",
+    "pass": true,
+    "detail": "maxDbhErr=0.127 cm"
+  },
+  {
+    "name": "胸径精度达到 <0.5cm 裕量",
+    "pass": true,
+    "detail": "maxDbhErr=0.127 cm"
+  },
+  {
+    "name": "IndexedDB 数据库已创建",
+    "pass": true,
+    "detail": "[\"forest-cloud-db\"]"
+  },
+  {
+    "name": "手动合并 T001+T002 后株数 80→79",
+    "pass": true,
+    "detail": "80 -> 79"
+  },
+  {
+    "name": "框/盒选拆分生成新树 (79→80)",
+    "pass": true,
+    "detail": "after=80, newId=81"
+  },
+  {
+    "name": "拆分新树胸径重新拟合有效",
+    "pass": true,
+    "detail": "newId=81 D=23.37cm rmse=3.55mm"
+  },
+  {
+    "name": "未改动树胸径重新拟合有效",
+    "pass": true,
+    "detail": "D=30.46cm"
+  },
+  {
+    "name": "导出单木 CSV 非空且含表头",
+    "pass": true,
+    "detail": "csvChars=7980"
+  },
+  {
+    "name": "导出每树 LAS ZIP 有内容",
+    "pass": true,
+    "detail": "zipBytes=35327300"
+  },
+  {
+    "name": "WebGL 渲染循环运行 (FPS 读数)",
+    "pass": true,
+    "detail": "fps=55"
+  },
+  {
+    "name": "千万点云生成 (~10M)",
+    "pass": true,
+    "detail": "points=10216123"
+  },
+  {
+    "name": "千万点分块渲染不崩溃且有 FPS",
+    "pass": true,
+    "detail": "fps=23, chunks=36"
+  }
+]
