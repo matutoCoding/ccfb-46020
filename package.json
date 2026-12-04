@@ -1,0 +1,24 @@
+{
+  "name": "forest-plot-ts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "林业样地点云单木分割与测树系统 (TypeScript + WebGL2 + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "gen:sample": "tsx scripts/generate-sample-las.ts",
+    "validate": "tsx scripts/validate-accuracy.ts",
+    "stress": "tsx scripts/stress-check.ts",
+    "smoke": "node scripts/smoke-browser.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "puppeteer-core": "^23.11.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.3.5"
+  }
+}
